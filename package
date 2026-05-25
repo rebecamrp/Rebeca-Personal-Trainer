@@ -1,0 +1,16 @@
+
+### 1.3 Verificar `package.json`
+
+Certifique-se de que seu `package.json` tem:
+
+```json
+{
+  "name": "personal-consultoria-site",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview --host"
+  }
+}
